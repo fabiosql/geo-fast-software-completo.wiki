@@ -7,7 +7,7 @@ Através da solução que estou propondo nesse projeto, não exclui definitivame
 
 
 ### Esse projeto é divido em 3 partes:
-* 1 sistema web que o cliente poderá acessar a geolocalização em tempo real do veiculo.
+* 1 sistema web que o cliente poderá acessar a geolocalização em tempo real do veiculo integrado com a API do Google Maps.
 * 1 software embarcado (Módulo Ttgo Tbeam Esp3) que será utilizado para capturar a geolocalização do veiculo e enviar para a nuvem.
 
 ![](https://camo.githubusercontent.com/d248f9ea0e8bec236d532a167cce174282bf9dbcf03e800d5f806f5b4e064417/68747470733a2f2f692e6962622e636f2f4a524c665330392f43617074757261722e706e67)
