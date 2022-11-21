@@ -1,5 +1,6 @@
 ## Projeto IOT para geolocalização de veículos.
 
+### Proposta
 Segundo o site globo.com houve em São Paulo 49.731 registros de furto de veículos. Um aumento de 32% em relação ao ano anterior (2021). A proposta atual é desenvolver uma solução que que possa facilitar a localização de um veículo roubado com tecnologias baratas para qualquer Brasileiro, tornando-as acessíveis para qualquer proprietário de veículo e sem nenhum custo mensal adicional.
 Hoje em dia há dezenas de empresas que oferecem serviços de rastreamento, mas infelizmente acaba não sendo tão rápido entrar em contato com a empresa para comunicar o roubo/furto do veículo, sendo um dos principais problemas o fato da possibilidade de o ladrão levar junto o aparelho celular, tornando maior a dificuldade para encontrar o veículo.
 Através da solução que estou propondo nesse projeto, não exclui definitivamente a necessidade do proprietário do veículo de possuir um seguro, mas essa nova solução vem como uma segurança complementar, uma vez que o proprietário não precisará depender da seguradora, pois ao conseguir acesso a internet, poderá por conta própria ir atrás do veículo.
